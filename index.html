@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Eddah 💜</title>
+<link rel="icon" href="favicon.svg">
+<meta name="claude:search" content="An animated love story in purple and pink. The reader opens an envelope and taps through scenes where thousands of lights form words, pulls notes from a jar, reads a handwritten letter and holds a heart for a fireworks finale.">
+<meta property="og:title" content="For Eddah 💜">
+<meta property="og:description" content="Something I made just for you. Open it when you have a quiet moment.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Dancing+Script:wght@700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<section class="scene mid on" id="gate">
+  <p class="hint">A letter has arrived for</p>
+  <h1>Eddah</h1>
+  <button id="env" aria-label="Open your letter"><i></i><b>💜</b></button>
+  <p class="hint">Tap to open. Turn your sound up.</p>
+</section>
+
+<section class="scene" data-shape="Eddah">
+  <p class="say">Before this year ends, I need you to know something.</p>
+  <button class="btn next">Tell me</button>
+</section>
+
+<section class="scene" data-shape="heart">
+  <h2>This year</h2>
+  <p class="say">This year with you has meant more to me than I know how to say. Having you beside me is the best part of my life.</p>
+  <button class="btn next">And then?</button>
+</section>
+
+<section class="scene" data-shape="moon">
+  <p class="say">And then the most precious thing happened.<br>You gave me someone...</p>
+  <button class="btn next">Who?</button>
+</section>
+
+<section class="scene" data-shape="Rowan">
+  <h2>Our son</h2>
+  <p class="say">You carried him and brought him into this world. You made me his father. Thank you for your strength and every tired night.</p>
+  <button class="btn next">I have more to say</button>
+</section>
+
+<section class="scene mid">
+  <div id="paper" aria-label="A letter from Derrick"></div>
+  <button class="btn next" id="afterletter">Keep going</button>
+</section>
+
+<section class="scene mid">
+  <h2>My jar of reasons</h2>
+  <button id="jar" aria-label="Pull a note from the jar">💗💜🤍<br>💜💗💜<br>🤍💜💗</button>
+  <p id="slip" aria-live="polite">Tap the jar to pull out a note.</p>
+  <button class="btn next" hidden>Keep going</button>
+</section>
+
+<section class="scene mid" id="photos">
+  <h2>Us</h2>
+  <div id="gallery"></div>
+  <button class="btn next">One last thing</button>
+</section>
+
+<section class="scene" id="last" data-shape="heart">
+  <p class="say">Press and hold.<br>This is how much I love you.</p>
+  <button id="hold" aria-label="Press and hold to receive my love"><span>💗</span></button>
+</section>
+
+<section class="scene" id="end" data-shape="I love|you">
+  <h2>Forever yours, Derrick</h2>
+  <p class="say">You, me and Rowan.<br>Today, next year, and every year after.</p>
+  <a class="btn" href="https://wa.me/?text=I%20love%20you%20too%20%F0%9F%92%9C" target="_blank" rel="noopener">Send him your love 💜</a>
+  <button id="again" style="background:none;margin-top:18px;color:var(--lilac)">Watch again</button>
+</section>
+
+<canvas id="fx" aria-hidden="true"></canvas>
+<button id="mute" hidden style="position:fixed;top:14px;right:14px;z-index:5;background:#0007;border:1px solid #fff3;border-radius:30px;padding:7px 14px;font-size:.8rem">Music on ♪</button>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
